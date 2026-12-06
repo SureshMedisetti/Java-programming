@@ -1,4 +1,4 @@
-package advanceJava;
+package multithreading;
 
 class Counter{
     int counter;

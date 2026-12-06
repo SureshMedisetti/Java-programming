@@ -1,3 +1,4 @@
+package oops;
 interface Payment{
     void pay(double amount);
 }

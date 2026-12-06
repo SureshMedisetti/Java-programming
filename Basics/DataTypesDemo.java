@@ -1,7 +1,6 @@
 public class DataTypesDemo {
     public static void main(String[] args) {
 
-        // -------- Primitive Data Types --------
         byte b = 100;              // 1 byte
         short s = 30000;           // 2 bytes
         int i = 100000;            // 4 bytes
@@ -10,16 +9,14 @@ public class DataTypesDemo {
         float f = 3.14f;           // 4 bytes
         double d = 3.14159265359;  // 8 bytes
 
-        char c = 'A';              // 2 bytes (Unicode character)
+        char c = 'A';              // 2 bytes 
         boolean flag = true;       // 1 bit
 
-        // -------- Non-Primitive Data Types --------
-        String str = "Hello, Java"; // String (class in Java)
+        String str = "Hello, Java"; // String 
         int[] arr = {1, 2, 3, 4, 5}; // Array
         Integer wrapperInt = Integer.valueOf(50); // Wrapper class example
         StringBuilder sb = new StringBuilder("Java"); // Class object
 
-        // -------- Output --------
         System.out.println("byte: " + b);
         System.out.println("short: " + s);
         System.out.println("int: " + i);

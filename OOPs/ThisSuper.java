@@ -1,4 +1,4 @@
-package OOPS;
+package oops;
 
 class Vehicles{
     String brand;

@@ -1,4 +1,4 @@
-package OOPS;
+package oops;
 
 class Calculator{
     public int add(int a, int b){

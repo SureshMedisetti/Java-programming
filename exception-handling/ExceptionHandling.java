@@ -1,4 +1,4 @@
-package advanceJava;
+
 
 //custom exception
 class InvalidAgeException extends Exception{

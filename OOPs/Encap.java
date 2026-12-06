@@ -1,3 +1,4 @@
+package oops;
 class BankDetails{
     private long Accno;
     private String AccName;
