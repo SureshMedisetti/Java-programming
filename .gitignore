@@ -36,3 +36,7 @@ target/
 # JVM crash logs
 hs_err_pid*
 replay_pid*
+
+# macOS system files
+.DS_Store
+**/.DS_Store
