@@ -1,4 +1,38 @@
+
+# Java compiled files
 *.class
+
+# Log files
+*.log
+
+# Build directories
 bin/
 out/
+build/
+target/
+
+# IDE settings
 .idea/
+.vscode/
+
+# macOS files
+.DS_Store
+
+# BlueJ files
+*.ctxt
+
+# Java Mobile Tools
+.mtj.tmp/
+
+# Java packages and archives
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# JVM crash logs
+hs_err_pid*
+replay_pid*
