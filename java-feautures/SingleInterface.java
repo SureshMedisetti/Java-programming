@@ -1,6 +1,4 @@
 
-
-
 @FunctionalInterface
 interface Add{
     int add(int i, int j);
