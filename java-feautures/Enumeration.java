@@ -1,4 +1,4 @@
-enum Day{
+enum Days{
     Sunday,
     Monday,
     Tuesday,
@@ -10,7 +10,7 @@ enum Day{
 
 public class Enumeration {
     public static void main(String[] args) {
-        Day today = Day.Thursday;
+        Days today = Days.Thursday;
         System.out.println(today);
     }
 }
