@@ -2,7 +2,7 @@
 
 Welcome to my Java Learning Repository!
 
-I am learning Java from basics to advanced concepts. This repository contains my notes, programs, practice problems, and projects.
+I am learning Java from basics to advanced concepts. This repository contains my programs, practice problems, and projects.
 
 ## 📚 Topics Covered
 
