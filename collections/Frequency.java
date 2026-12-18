@@ -13,7 +13,6 @@ public class Frequency {
         StringTokenizer str = new StringTokenizer(br.readLine(), " "); 
         Map<String,Integer> result = new HashMap<>();
 
-        int counter = 1;
         while(str.hasMoreTokens()){
             String word = str.nextToken();
             result.put(word, result.getOrDefault(word,0)+1);
